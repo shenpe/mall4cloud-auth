@@ -1,0 +1,19 @@
+{
+  "name": "mall4cloud-auth",
+  "system": "mall4cloud",
+  "role": "SERVICE",
+  "description": "认证服务：账号登录、验证码、Token 发放与校验。",
+  "techStack": "Java 17 / Spring Boot 4.0.3 / Spring Cloud / Nacos / Maven",
+  "isEntry": false,
+  "allowAgentModify": true,
+  "buildCommand": "mvn -q -DskipTests package",
+  "testCommand": "mvn -q test",
+  "dependsOn": [
+    "mall4cloud-common-api"
+  ],
+  "modules": [
+    "mall4cloud-auth"
+  ],
+  "language": "Java",
+  "port": 9101
+}
